@@ -35,7 +35,8 @@
     "yarn-upgrade-all": "^0.8.1"
   },
   "resolutions": {
-    "brace-expansion": "<2.0.0 || >=2.1.7"
+    "brace-expansion": "<2.0.0 || >=2.1.7",
+    "tar": "^8.0.4"
   },
   "packageManager": "yarn@4.17.1"
 }
