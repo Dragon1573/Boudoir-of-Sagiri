@@ -1205,7 +1205,7 @@ __metadata:
     hexo-renderer-pug: "npm:^3.0.0"
     hexo-renderer-stylus: "npm:^3.0.1"
     hexo-server: "npm:^3.0.0"
-    hexo-theme-butterfly: "npm:^5.7.2"
+    hexo-theme-butterfly: "npm:^5.7.3"
     hexo-wordcount: "npm:^6.0.1"
     markdown-it-emoji: "npm:^3.1.0"
     markdown-it-mathjax3: "npm:^5.2.0"
@@ -1214,15 +1214,15 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"hexo-theme-butterfly@npm:^5.7.2":
-  version: 5.7.2
-  resolution: "hexo-theme-butterfly@npm:5.7.2"
+"hexo-theme-butterfly@npm:^5.7.3":
+  version: 5.7.3
+  resolution: "hexo-theme-butterfly@npm:5.7.3"
   dependencies:
     hexo-renderer-pug: "npm:^3.0.0"
     hexo-renderer-stylus: "npm:^3.0.1"
     hexo-util: "npm:^4.0.0"
     moment-timezone: "npm:^0.6.6"
-  checksum: 10c0/4c3efd2bb19dd9b6ad705d57c8d44b9982c7383a1408a257df266023a1acbb1a50db4068855d62137c8c63de4071d02f6deeddbbed146a89bfa48a3364594ab9
+  checksum: 10c0/5f4338ffcb3c5163610fc4648ac2a49f77eb097b5108ab95d90345a5ef8b7fff02b0a543033e5796714f61c35e3853375c1b00480bfe5890c46f460ff996b9e7
   languageName: node
   linkType: hard
 
