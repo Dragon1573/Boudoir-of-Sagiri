@@ -40,5 +40,5 @@
     "stylus/glob": "^14.0.6",
     "tar": "^8.0.4"
   },
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }
