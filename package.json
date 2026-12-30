@@ -39,7 +39,7 @@
     "domutils": "^4.1.0",
     "hexo-renderer-stylus/stylus": "^0.64.0",
     "stylus/glob": "^14.0.6",
-    "tar": "^8.0.4"
+    "tar": "^8.1.5"
   },
   "packageManager": "yarn@4.19.0"
 }
