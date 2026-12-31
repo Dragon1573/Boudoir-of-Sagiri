@@ -1198,7 +1198,7 @@ __metadata:
     hexo-server: "npm:^3.0.0"
     hexo-theme-butterfly: "npm:^5.7.3"
     hexo-wordcount: "npm:^6.0.1"
-    markdown-it-emoji: "npm:^3.1.0"
+    markdown-it-emoji: "npm:^3.1.1"
     markdown-it-mathjax3: "npm:^5.2.0"
     markdown-it-merge-cells: "npm:^2.0.0"
     yarn-upgrade-all: "npm:^0.8.1"
@@ -1612,10 +1612,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-it-emoji@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "markdown-it-emoji@npm:3.1.0"
-  checksum: 10c0/1312a2e8e5ede378f9fb86050c2521359e54fc60c1d9c6970990e1267758027d6dc26f486b44b35e0c6657aab3a8c1ec14acf21d4c34e7dd936e596bebcffe00
+"markdown-it-emoji@npm:^3.1.1":
+  version: 3.1.1
+  resolution: "markdown-it-emoji@npm:3.1.1"
+  checksum: 10c0/2325732de2a5a0227cf5320ce4a897f3d7fa97050c0849c1402dc3858e39248f344465cc6d5d6906c79b95dc2cc5ac233bf02c203f3e2e2c5f3b0939151f49c3
   languageName: node
   linkType: hard
 
