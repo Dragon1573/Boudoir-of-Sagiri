@@ -37,6 +37,7 @@
   "resolutions": {
     "brace-expansion": "<2.0.0 || >=2.1.7",
     "domutils": "^4.1.0",
+    "glob": "^15.0.5",
     "hexo-renderer-stylus/stylus": "^0.64.0",
     "stylus/glob": "^14.0.6",
     "tar": "^8.1.5"
